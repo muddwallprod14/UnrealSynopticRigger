@@ -1,0 +1,25 @@
+# Unreal Engine Synoptic Rigger - Requirements
+# This project is designed to run within Unreal Engine's Python environment
+
+# Core dependencies (included with Unreal Engine)
+# unreal - Unreal Engine Python API (included with UE)
+# numpy - Numerical computing (included with UE)
+# json - JSON handling (built-in Python)
+
+# Optional dependencies for enhanced functionality
+# These may need to be installed separately if not available in UE
+
+# For advanced mathematical operations
+numpy>=1.21.0
+
+# For enhanced data structures (if not available in UE)
+dataclasses>=0.6; python_version<"3.7"
+
+# For type hints (if not available in UE)
+typing-extensions>=3.7.4; python_version<"3.8"
+
+# Development dependencies (optional)
+# pytest>=6.0.0
+# black>=21.0.0
+# flake8>=3.8.0
+# mypy>=0.800
