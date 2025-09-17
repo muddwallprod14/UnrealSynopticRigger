@@ -133,6 +133,7 @@ config/
 temp/
 output/
 *.json
-*.md
+# Allow specific markdown files
 !README.md
 !LICENSE
+!GITHUB_SETUP.md
