@@ -8,13 +8,13 @@ echo ""
 # Check if remote already exists
 if git remote get-url origin >/dev/null 2>&1; then
     echo "Remote 'origin' already exists. Updating URL..."
-    read -p "Enter your GitHub repository URL (e.g., https://github.com/yourusername/unreal-synoptic-rigger.git): " REPO_URL
+    read -p "https://github.com/muddwallprod14/tests.git" REPO_URL
     git remote set-url origin "$REPO_URL"
 else
     echo "Adding remote 'origin'..."
-    read -p "Enter your GitHub repository URL (e.g., https://github.com/yourusername/unreal-synoptic-rigger.git): " REPO_URL
+    read -p "https://github.com/muddwallprod14/tests.git" REPO_URL
     git remote add origin "$REPO_URL"
-fi
+if
 
 echo ""
 echo "Pushing to GitHub..."
